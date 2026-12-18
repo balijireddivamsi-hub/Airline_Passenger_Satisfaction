@@ -123,13 +123,7 @@ footer {
 @st.cache_resource
 def load_model():
 
-    return joblib.load(
-<<<<<<< HEAD
-        "airline_satisfaction_compressed.pkl"
-=======
-        "airline_satisfaction_model.pkl"
->>>>>>> 7de104411be885be3b6a73536669b4295ac649e0
-    )
+    return joblib.load("airline_satisfaction_compressed.pkl")
 
 
 try:
