@@ -4,4 +4,9 @@ __pycache__/
 .ipynb_checkpoints/
 .env
 .venv/
+<<<<<<< HEAD
 .git/
+=======
+.git/
+airline_satisfaction_model.pkl
+>>>>>>> 7de104411be885be3b6a73536669b4295ac649e0
