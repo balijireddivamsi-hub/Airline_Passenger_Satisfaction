@@ -1,0 +1,8 @@
+myenv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.venv/
+.git/
+airline_satisfaction_model.pkl
